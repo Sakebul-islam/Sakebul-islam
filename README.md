@@ -45,7 +45,7 @@
 > **Mid-level Frontend Developer · [Unlocklive IT Limited](https://unlocklive.com)** · Dhaka · Apr 2024 – present
 >
 > - Build client web apps: Figma designs into responsive React and Next.js interfaces, connected to REST APIs, with Node.js and Express backends when a feature needs one.
-> - Shipped **40+ website templates approved by Envato** and sold on ThemeForest, including Averto, Dinevo and SaasLyn.
+> - Ship **website templates approved by Envato** and sold on ThemeForest, including Averto, Dinevo and SaasLyn.
 > - Architect multi-demo Next.js (App Router) templates in React 19 and TypeScript with reusable components and typed content files.
 > - Add smooth GSAP, Lenis and Swiper motion while keeping pages fast, SEO-ready and accessible.
 >
@@ -62,21 +62,21 @@
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
-      <a href="https://averto-leanding.vercel.app/"><img src="./images/p-averto.png" alt="Averto — Next.js agency template, 69 sales" width="270" /></a>
+      <a href="https://averto-leanding.vercel.app/"><img src="./images/p-averto.png" alt="Averto — Next.js agency template" width="270" /></a>
       <br />
       <a href="https://averto-leanding.vercel.app/"><b>▶ Live preview</b></a>
       <br />
       <a href="https://themeforest.net/item/averto-creative-digital-agency-nextjs-template/59342357">ThemeForest</a> · <a href="https://sakebul.com/work/averto-nextjs">Case study</a>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://saaslyn-leanding.netlify.app/"><img src="./images/p-saaslyn.png" alt="SaasLyn — SaaS and AI startup HTML template, 52 sales" width="270" /></a>
+      <a href="https://saaslyn-leanding.netlify.app/"><img src="./images/p-saaslyn.png" alt="SaasLyn — SaaS and AI startup HTML template" width="270" /></a>
       <br />
       <a href="https://saaslyn-leanding.netlify.app/"><b>▶ Live preview</b></a>
       <br />
       <a href="https://themeforest.net/item/saaslyn-saas-ai-tech-startup-html-template/60544759">ThemeForest</a> · <a href="https://sakebul.com/work/saaslyn-html">Case study</a>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://feux-landing-html.netlify.app/"><img src="./images/p-feux.png" alt="Feux — creative agency HTML template, 43 sales" width="270" /></a>
+      <a href="https://feux-landing-html.netlify.app/"><img src="./images/p-feux.png" alt="Feux — creative agency HTML template" width="270" /></a>
       <br />
       <a href="https://feux-landing-html.netlify.app/"><b>▶ Live preview</b></a>
       <br />
@@ -85,7 +85,7 @@
   </tr>
 </table>
 
-<sub>164 sales across these 3 best-selling ThemeForest templates · 25 projects in all — see <a href="https://sakebul.com/work">sakebul.com/work</a> for more, including web apps like SkillUP, Kola and Martaxo.</sub>
+<sub>See <a href="https://sakebul.com/work">sakebul.com/work</a> for full-stack apps too: RoomMate Hub and GearUp (Node.js, PostgreSQL, Prisma), Dinevo and EduFlow LMS.</sub>
 
 <br /><br />
 
@@ -100,7 +100,7 @@
   </tr>
   <tr>
     <td align="right"><b>⚙️ Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase&theme=dark" alt="Backend" /></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,postgres,prisma,mongodb,redis,firebase&theme=dark" alt="Backend" /></td>
   </tr>
   <tr>
     <td align="right"><b>🚢 DevOps</b></td>
