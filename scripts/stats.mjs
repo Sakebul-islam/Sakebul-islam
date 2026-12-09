@@ -3,7 +3,7 @@
 // never depends on a third-party image server.
 //
 //   GITHUB_TOKEN=... node scripts/stats.mjs            -> live data
-//   node scripts/stats.mjs --mock scripts/mock.json    -> local preview
+//   node scripts/stats.mjs --data data.json            -> numbers collected from public pages
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 
@@ -26,11 +26,7 @@ query ($login: String!) {
     createdAt
     followers { totalCount }
     pullRequests { totalCount }
-    issues { totalCount }
-    repositoriesContributedTo(contributionTypes: [COMMIT, PULL_REQUEST, ISSUE, REPOSITORY]) { totalCount }
     contributionsCollection {
-      totalCommitContributions
-      restrictedContributionsCount
       contributionCalendar {
         totalContributions
         weeks { contributionDays { date contributionCount } }
@@ -52,6 +48,29 @@ query ($login: String!) {
 async function load() {
   const i = process.argv.indexOf("--mock");
   if (i > -1) return JSON.parse(await readFile(process.argv[i + 1], "utf8"));
+  // --data: numbers collected from public profile pages (no token needed).
+  // Languages are counted by each repo's main language, not by bytes.
+  const j = process.argv.indexOf("--data");
+  if (j > -1) {
+    const d = JSON.parse(await readFile(process.argv[j + 1], "utf8"));
+    const total = d.days.reduce((a, x) => a + x.contributionCount, 0);
+    return {
+      langTitle: "Main language by repository",
+      pullRequests: { totalCount: d.pullRequests },
+      contributionsCollection: {
+        contributionCalendar: {
+          totalContributions: total,
+          weeks: [{ contributionDays: d.days }],
+        },
+      },
+      repositories: {
+        totalCount: d.repoCount,
+        nodes: [
+          { stargazerCount: d.stars, languages: { edges: d.langs.map((l) => ({ size: l.count, node: { name: l.name, color: l.color } })) } },
+        ],
+      },
+    };
+  }
   const token = process.env.GITHUB_TOKEN;
   if (!token) throw new Error("GITHUB_TOKEN is not set");
   const res = await fetch("https://api.github.com/graphql", {
@@ -75,9 +94,6 @@ function frame(w, h, title, body) {
   .v { font: 700 14px ${FONT}; fill: ${C.text}; }
   .s { font: 400 12px ${FONT}; fill: ${C.muted}; }
   .big { font: 800 30px ${FONT}; fill: ${C.text}; }
-  @keyframes fade { from { opacity: 0 } to { opacity: 1 } }
-  .row { opacity: 0; animation: fade .4s ease-out forwards; }
-  @media (prefers-reduced-motion: reduce) { .row { animation: none; opacity: 1; } }
 </style>
 <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="10" fill="${C.bg}" stroke="${C.line}"/>
 <text x="25" y="36" class="t">${esc(title)}</text>
@@ -88,12 +104,13 @@ ${body}
 function statsCard(u) {
   const cc = u.contributionsCollection;
   const stars = u.repositories.nodes.reduce((a, r) => a + r.stargazerCount, 0);
+  const days = cc.contributionCalendar.weeks.flatMap((w) => w.contributionDays);
   const rows = [
     ["Contributions (last 12 months)", cc.contributionCalendar.totalContributions],
-    ["Commits (last 12 months)", cc.totalCommitContributions + cc.restrictedContributionsCount],
+    ["Active days (last 12 months)", days.filter((d) => d.contributionCount > 0).length],
+    ["Busiest day", Math.max(0, ...days.map((d) => d.contributionCount))],
     ["Public repositories", u.repositories.totalCount],
     ["Pull requests", u.pullRequests.totalCount],
-    ["Contributed to", u.repositoriesContributedTo.totalCount],
     ["Stars earned", stars],
   ];
   const body = rows
@@ -154,7 +171,7 @@ function langCard(u, count = 8) {
   const body = `<clipPath id="bar"><rect x="25" y="55" width="${barW}" height="9" rx="4.5"/></clipPath>
 <g clip-path="url(#bar)">${bar}</g>
 ${legend}`;
-  return frame(495, 205, "Most used languages", body);
+  return frame(495, 205, u.langTitle || "Most used languages", body);
 }
 
 function activityCard(u, days = 31) {

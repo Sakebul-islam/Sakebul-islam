@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Contribution activity">
+<style>
+  .t { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #D4FF3F; }
+  .l { font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #8B8B91; }
+  .v { font: 700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #F4F3EE; }
+  .s { font: 400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #8B8B91; }
+  .big { font: 800 30px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #F4F3EE; }
+</style>
+<rect x="0.5" y="0.5" width="999" height="299" rx="10" fill="#0A0A0B" stroke="#1E1E22"/>
+<text x="25" y="36" class="t">Contribution activity</text>
+<text x="975" y="36" class="l" text-anchor="end">571 contributions in the last 31 days</text>
+<defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1">
+  <stop offset="0" stop-color="#A99BFF" stop-opacity=".35"/><stop offset="1" stop-color="#A99BFF" stop-opacity="0"/>
+</linearGradient></defs>
+<line x1="55" x2="975" y1="250.0" y2="250.0" stroke="#1E1E22"/>
+<text x="43" y="254" class="s" text-anchor="end">0</text>
+<line x1="55" x2="975" y1="205.0" y2="205.0" stroke="#1E1E22"/>
+<text x="43" y="209" class="s" text-anchor="end">17</text>
+<line x1="55" x2="975" y1="160.0" y2="160.0" stroke="#1E1E22"/>
+<text x="43" y="164" class="s" text-anchor="end">34</text>
+<line x1="55" x2="975" y1="115.0" y2="115.0" stroke="#1E1E22"/>
+<text x="43" y="119" class="s" text-anchor="end">51</text>
+<line x1="55" x2="975" y1="70.0" y2="70.0" stroke="#1E1E22"/>
+<text x="43" y="74" class="s" text-anchor="end">68</text>
+<path d="M55.0 226.2 L85.7 236.8 L116.3 250.0 L147.0 239.4 L177.7 250.0 L208.3 250.0 L239.0 226.2 L269.7 231.5 L300.3 228.8 L331.0 220.9 L361.7 173.2 L392.3 191.8 L423.0 205.0 L453.7 96.5 L484.3 175.9 L515.0 99.1 L545.7 183.8 L576.3 70.0 L607.0 199.7 L637.7 250.0 L668.3 197.1 L699.0 242.1 L729.7 231.5 L760.3 231.5 L791.0 218.2 L821.7 194.4 L852.3 250.0 L883.0 154.7 L913.7 202.4 L944.3 72.6 L975.0 239.4 L975.0 250 L55 250 Z" fill="url(#fill)"/>
+<path d="M55.0 226.2 L85.7 236.8 L116.3 250.0 L147.0 239.4 L177.7 250.0 L208.3 250.0 L239.0 226.2 L269.7 231.5 L300.3 228.8 L331.0 220.9 L361.7 173.2 L392.3 191.8 L423.0 205.0 L453.7 96.5 L484.3 175.9 L515.0 99.1 L545.7 183.8 L576.3 70.0 L607.0 199.7 L637.7 250.0 L668.3 197.1 L699.0 242.1 L729.7 231.5 L760.3 231.5 L791.0 218.2 L821.7 194.4 L852.3 250.0 L883.0 154.7 L913.7 202.4 L944.3 72.6 L975.0 239.4" fill="none" stroke="#D4FF3F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="55.0" cy="226.2" r="3.5" fill="#A99BFF"/><circle cx="85.7" cy="236.8" r="3.5" fill="#A99BFF"/><circle cx="116.3" cy="250.0" r="3.5" fill="#A99BFF"/><circle cx="147.0" cy="239.4" r="3.5" fill="#A99BFF"/><circle cx="177.7" cy="250.0" r="3.5" fill="#A99BFF"/><circle cx="208.3" cy="250.0" r="3.5" fill="#A99BFF"/><circle cx="239.0" cy="226.2" r="3.5" fill="#A99BFF"/><circle cx="269.7" cy="231.5" r="3.5" fill="#A99BFF"/><circle cx="300.3" cy="228.8" r="3.5" fill="#A99BFF"/><circle cx="331.0" cy="220.9" r="3.5" fill="#A99BFF"/><circle cx="361.7" cy="173.2" r="3.5" fill="#A99BFF"/><circle cx="392.3" cy="191.8" r="3.5" fill="#A99BFF"/><circle cx="423.0" cy="205.0" r="3.5" fill="#A99BFF"/><circle cx="453.7" cy="96.5" r="3.5" fill="#A99BFF"/><circle cx="484.3" cy="175.9" r="3.5" fill="#A99BFF"/><circle cx="515.0" cy="99.1" r="3.5" fill="#A99BFF"/><circle cx="545.7" cy="183.8" r="3.5" fill="#A99BFF"/><circle cx="576.3" cy="70.0" r="3.5" fill="#A99BFF"/><circle cx="607.0" cy="199.7" r="3.5" fill="#A99BFF"/><circle cx="637.7" cy="250.0" r="3.5" fill="#A99BFF"/><circle cx="668.3" cy="197.1" r="3.5" fill="#A99BFF"/><circle cx="699.0" cy="242.1" r="3.5" fill="#A99BFF"/><circle cx="729.7" cy="231.5" r="3.5" fill="#A99BFF"/><circle cx="760.3" cy="231.5" r="3.5" fill="#A99BFF"/><circle cx="791.0" cy="218.2" r="3.5" fill="#A99BFF"/><circle cx="821.7" cy="194.4" r="3.5" fill="#A99BFF"/><circle cx="852.3" cy="250.0" r="3.5" fill="#A99BFF"/><circle cx="883.0" cy="154.7" r="3.5" fill="#A99BFF"/><circle cx="913.7" cy="202.4" r="3.5" fill="#A99BFF"/><circle cx="944.3" cy="72.6" r="3.5" fill="#A99BFF"/><circle cx="975.0" cy="239.4" r="3.5" fill="#A99BFF"/>
+<text x="55.0" y="280" class="s" text-anchor="middle">11/09</text><text x="208.3" y="280" class="s" text-anchor="middle">11/14</text><text x="361.7" y="280" class="s" text-anchor="middle">11/19</text><text x="515.0" y="280" class="s" text-anchor="middle">11/24</text><text x="668.3" y="280" class="s" text-anchor="middle">11/29</text><text x="821.7" y="280" class="s" text-anchor="middle">12/04</text><text x="975.0" y="280" class="s" text-anchor="middle">12/09</text>
+</svg>
