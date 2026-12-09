@@ -143,6 +143,10 @@
     <td align="right"><b>Tools</b></td>
     <td><img src="https://skillicons.dev/icons?i=git,github,figma,vscode,postman&theme=dark" alt="Git, GitHub, Figma, VS Code, Postman" /></td>
   </tr>
+  <tr>
+    <td align="right"><b>AI tools</b></td>
+    <td><img src="./images/ai-tools.svg" alt="Claude Code, Cursor, Antigravity, OpenCode, Command Code" /><br /><sub>Claude Code · Cursor · Antigravity · OpenCode · Command Code</sub></td>
+  </tr>
 </table>
 
 <br />
