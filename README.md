@@ -23,7 +23,7 @@
 
 <br />
 
-<img src="./images/about.png" alt="about.ts — Sakebul Islam, Full-stack Developer from Dhaka, Bangladesh" width="100%" />
+<img src="./images/about-v2.png" alt="about.ts — Sakebul Islam, Full-stack Developer from Dhaka, Bangladesh" width="100%" />
 
 </div>
 
