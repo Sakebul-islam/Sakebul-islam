@@ -31,7 +31,7 @@
 
 > **Hi, I'm Sakebul**, a full-stack developer from **Dhaka, Bangladesh**.
 > I build web products end to end: **Next.js and React** on the front, **Node.js, Express and PostgreSQL with Prisma** behind them, with authentication, Stripe payments, role-based dashboards and REST APIs in between.
-> Right now I'm going deeper on the shipping side: **Docker, CI/CD, NestJS and AWS**. Open to full-stack roles.
+> Right now I'm going deeper on the shipping side: **Docker, CI/CD and AWS**. Open to full-stack roles.
 
 <br />
 
@@ -133,7 +133,7 @@
   </tr>
   <tr>
     <td align="right"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,postgres,prisma,mongodb,redis,firebase&theme=dark" alt="Node.js, Express, NestJS, PostgreSQL, Prisma, MongoDB, Redis, Firebase" /></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,mongodb,redis,firebase&theme=dark" alt="Node.js, Express, PostgreSQL, Prisma, MongoDB, Redis, Firebase" /></td>
   </tr>
   <tr>
     <td align="right"><b>DevOps</b></td>
