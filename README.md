@@ -145,7 +145,7 @@
   </tr>
   <tr>
     <td align="right"><b>AI tools</b></td>
-    <td><img src="./images/ai-tools.svg" alt="Claude Code, Cursor, Antigravity, OpenCode, Command Code" /><br /><sub>Claude Code · Cursor · Antigravity · OpenCode · Command Code</sub></td>
+    <td><img src="./images/ai-tools.svg" alt="Claude Code, Cursor, Google Antigravity, OpenCode, Command Code" /><br /><sub>Claude Code · Cursor · Google Antigravity · OpenCode · Command Code</sub></td>
   </tr>
 </table>
 
