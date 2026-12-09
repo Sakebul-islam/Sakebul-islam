@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="experience.ts: Mid-level Frontend Developer at Unlocklive IT Limited, April 2024 to present, building full-stack web apps">
+<style>
+  .m { font: 400 20px ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; fill: #F4F3EE; }
+  .k { fill: #A99BFF; }
+  .s { fill: #D4FF3F; }
+  .p { fill: #8B8B91; }
+  .bar { font: 400 16px ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; fill: #8B8B91; }
+  .cap { font: 700 13px 'Segoe UI', Ubuntu, Arial, sans-serif; fill: #D4FF3F; letter-spacing: .06em; }
+  .h { font: 700 28px 'Segoe UI', Ubuntu, Arial, sans-serif; fill: #F4F3EE; }
+  .sub { font: 400 15px ui-monospace, Consolas, Menlo, monospace; fill: #8B8B91; }
+</style>
+<rect x="0.5" y="0.5" width="1199" height="439" rx="20" fill="#0E0E10" stroke="#2A2A2E"/>
+<path d="M20 0.5h1160a19.5 19.5 0 0 1 19.5 19.5v38H0.5V20A19.5 19.5 0 0 1 20 0.5z" fill="#141416"/>
+<line x1="0" x2="1200" y1="58" y2="58" stroke="#232327"/>
+<circle cx="35" cy="29" r="7" fill="#FF5F57"/><circle cx="60" cy="29" r="7" fill="#FEBC2E"/><circle cx="85" cy="29" r="7" fill="#D4FF3F"/>
+<text x="120" y="34" class="bar">experience.ts  —  sakebul-islam</text>
+
+<text x="46" y="110" class="m"><tspan class="k">const</tspan> work = {</text>
+<text x="70" y="150" class="m">role: <tspan class="s">"Mid-level Frontend Developer"</tspan>,</text>
+<text x="70" y="190" class="m">company: <tspan class="s">"Unlocklive IT Limited"</tspan>,</text>
+<text x="70" y="230" class="m">period: <tspan class="s">"Apr 2024 – present"</tspan>,</text>
+<text x="70" y="270" class="m">builds: [<tspan class="s">"full-stack web apps"</tspan>, <tspan class="s">"ThemeForest templates"</tspan>],</text>
+<text x="70" y="310" class="m">stack: [<tspan class="s">"Next.js"</tspan>, <tspan class="s">"React"</tspan>, <tspan class="s">"Node.js"</tspan>, <tspan class="s">"TypeScript"</tspan>],</text>
+<text x="46" y="350" class="m">};</text>
+
+<rect x="860.5" y="96.5" width="296" height="295" rx="16" fill="#111113" stroke="#2A2A2E"/>
+<text x="884" y="130" class="cap">FULL-STACK APPS</text>
+<text x="884" y="168" class="h">RoomMate Hub</text>
+<text x="884" y="200" class="h">GearUp</text>
+<text x="884" y="226" class="sub">Express · Prisma · PostgreSQL</text>
+<line x1="884" x2="1132" y1="246" y2="246" stroke="#2A2A2E"/>
+<text x="884" y="278" class="cap">ALSO BUILT</text>
+<text x="884" y="316" class="h">sakebul.com</text>
+<text x="884" y="342" class="sub">Next.js · CMS · AI chat</text>
+</svg>
